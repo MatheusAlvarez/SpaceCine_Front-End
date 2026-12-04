@@ -264,3 +264,31 @@ main p{
     font-weight: 400;
     width: 322px;
 }
+
+footer{
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    background-color: var(--color-black); 
+    padding: 80px 0;   
+}
+
+.footer-navigation h2{
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 25px;
+    font-weight: 400;    
+}
+
+.footer-navigation-itens{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-navigation-itens li a{
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    text-decoration: none;
+}
