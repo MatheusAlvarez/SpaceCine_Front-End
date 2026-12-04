@@ -144,3 +144,62 @@ main p{
     font-family: var(--font-title);
     font-weight: 400;
 }
+
+
+.section-differentials{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    background-color: var(--color-black);
+    padding: 80px 0;
+}
+
+.differentials-content > span{
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
+}
+
+.differentials-content h2{
+    color: var(--color-white);
+    font-size: 35px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-content h2 span{
+    color: var(--color-purple300);
+}
+
+.differentials-container-cards{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.differentials-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--color-dark);
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 5px;
+}
+
+.differentials-card h3{
+    color: var(--color-purple400);
+    font-size: 25px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-card p{
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 16px;    
+    width: 234px;    
+}
+
